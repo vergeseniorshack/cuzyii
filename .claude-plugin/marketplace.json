@@ -1,0 +1,24 @@
+{
+  "name": "perpad",
+  "owner": {
+    "name": "nirholas"
+  },
+  "description": "Autonomous perp-trading agents with limits the model cannot override.",
+  "plugins": [
+    {
+      "name": "perpad",
+      "source": "./plugins/perpad",
+      "description": "Configure, run in paper mode, verify the journal of, and inspect the risk limits of a perpad trading agent.",
+      "category": "development",
+      "tags": [
+        "hyperliquid",
+        "trading",
+        "perpetual-futures",
+        "risk-management",
+        "paper-trading"
+      ],
+      "homepage": "https://nirholas.github.io/perpad/",
+      "license": "MIT"
+    }
+  ]
+}

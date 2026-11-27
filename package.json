@@ -1,0 +1,74 @@
+{
+  "name": "perpad",
+  "version": "0.1.0",
+  "description": "Open-source TypeScript framework for autonomous AI perp-trading agents on Hyperliquid: hard risk limits enforced in code, a tamper-evident hash-chained decision journal, paper mode on live prices, and a read-only MCP server.",
+  "license": "MIT",
+  "author": "nirholas",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "perpad": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/perpad.git"
+  },
+  "homepage": "https://nirholas.github.io/perpad/",
+  "bugs": {
+    "url": "https://github.com/nirholas/perpad/issues"
+  },
+  "keywords": [
+    "hyperliquid",
+    "perpetual-futures",
+    "perps",
+    "trading-bot",
+    "ai-trading-agent",
+    "autonomous-agent",
+    "llm-agent",
+    "claude",
+    "anthropic",
+    "risk-management",
+    "paper-trading",
+    "tamper-evident",
+    "hash-chain",
+    "mcp",
+    "mcp-server",
+    "pump-fun",
+    "typescript",
+    "cli"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "site:build": "node site/build.mjs",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@nktkas/hyperliquid": "^0.33.3",
+    "viem": "^2.58.14",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "cross-spawn@>=7.0.0 <7.1.1": "^7.1.2",
+    "ws@>=8.0.0 <8.23.0": "^8.23.1",
+    "ws@>=7.0.0 <7.5.14": "^7.5.14"
+  }
+}
